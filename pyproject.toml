@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codex-self-team"
+version = "0.1.0"
+description = "Scaffold a four-role Codex agent team (planner/worker/tester/reviewer) with file-based coordination"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+authors = [{ name = "Xiaopeng Zuo" }]
+keywords = ["codex", "agents", "multi-agent", "scaffolding", "ai-coding"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Code Generators",
+]
+
+[project.scripts]
+codex-self-team = "codex_self_team.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/xiaopeng135823/codex-self-team"
+Issues = "https://github.com/xiaopeng135823/codex-self-team/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
